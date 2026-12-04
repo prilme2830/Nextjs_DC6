@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+1. WHY DO WE NEED TO AWAIT PARAMS IN NEXT.JS 16?
+    - because params can be asynchronous and await allows us to get the actual values
+2. When does loading.tsx show, and when does error.tsx show?
+    - loading.tsx shows the page is loading or waiting, while error show the error occurred after rendering
+3. Why must error.tsx start with "use client"?
+    - because the error.tsx components should be rendered on the client-side

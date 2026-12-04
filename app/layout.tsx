@@ -37,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <footer>
         <div className="border-t border-gray-800 py-4 text-center">
           <p className="text-sm text-gray-400">
-            &copy; {new Date().getFullYear()} April Mae. All rights reserved.
+            &copy; April Mae. All rights reserved.
           </p>
         </div>
       </footer>
