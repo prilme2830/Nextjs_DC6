@@ -13,7 +13,7 @@ export default function ProjectPage(){
         <ul>
             {projects.map((p) => (
             <li key={p.slug} className="mb-4">
-                <Link href={`/projects/${p.slug}`} className="text-white hover:underline">
+                <Link href={`/projects/${p.slug}`} className="text-black hover:underline">
                     {p.name}
                 </Link>
                 <p>{p.description}</p>

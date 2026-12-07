@@ -41,3 +41,9 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
     - loading.tsx shows the page is loading or waiting, while error show the error occurred after rendering
 3. Why must error.tsx start with "use client"?
     - because the error.tsx components should be rendered on the client-side
+
+
+1. The file that has use client is the favoriteButton file 
+2. it displays the content
+3. the use client is error because use client can be use in client component
+4. yes, because the favorite is only stored on reacts useState and it is not save on localStorage or database
