@@ -47,3 +47,9 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 2. it displays the content
 3. the use client is error because use client can be use in client component
 4. yes, because the favorite is only stored on reacts useState and it is not save on localStorage or database
+
+
+Performance Task: 
+1. The files that are client components are search box and favorite button because they are using useState and handle user interactions
+2. It does not need useclient because it only displays project data from the server and it passes to the search component.
+3. The server page passes the project list to the search box through props using projects={projects}.
